@@ -6,5 +6,5 @@ title: 瑞克个人主页
 
 这里写自我介绍、项目、联系方式。
 
-- [我的博客](posts/hello.md)
-- [GitHub](https://github.com/你的用户名)
+- [我的博客](posts/index.md)
+- [GitHub](https://github.com/index.md)
